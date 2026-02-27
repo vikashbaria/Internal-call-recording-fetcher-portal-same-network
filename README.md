@@ -18,6 +18,9 @@ Users can:
 * Play recordings in browser
 * Download recordings
 
+  
+![Single Page Application](https://raw.githubusercontent.com/vikashbaria/Internal-call-recording-fetcher-portal-same-network/refs/heads/main/Single_Page_Application.png)
+
 ## 🧠 Key Features
 
 * Dynamic network folder detection (RECYYYYMM/YYYYMMDD)
